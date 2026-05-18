@@ -1,0 +1,558 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>ViArc · AI Ad Studio — Ad videos built overnight</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="v3.css" />
+<link rel="stylesheet" href="v3-2.css" />
+</head>
+<body>
+
+<div class="cursor-blob" id="blob" style="position:fixed;width:320px;height:320px;border-radius:50%;background:radial-gradient(circle, color-mix(in oklab, var(--red) 35%, transparent), transparent 65%);pointer-events:none;mix-blend-mode:screen;z-index:1;top:0;left:0;opacity:.55;transition:opacity .3s"></div>
+
+<!-- NAV -->
+<nav class="nav" data-screen-label="01 Nav">
+  <div class="left">
+    <a class="logo" href="#"><span class="gl">V</span> ViArc</a>
+    <span class="small">v.3 · STUDIO 04</span>
+  </div>
+  <ul>
+    <li><a href="#pain">Why</a></li>
+    <li><a href="#wall">Work</a></li>
+    <li><a href="#process">Process</a></li>
+    <li><a href="#caps">Stack</a></li>
+    <li><a href="#pricing">Pricing</a></li>
+    <li><a href="#faq">FAQ</a></li>
+  </ul>
+  <div class="right">
+    <span class="small">NYC · LIS · DXB</span>
+    <a class="cta" href="#pricing">Get started <span class="arrow">→</span></a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero" data-screen-label="02 Hero">
+  <div class="bgmark" aria-hidden="true">ViArc</div>
+  <div class="container">
+    <div class="top">
+      <span class="tag"><span class="dot"></span>Accepting projects for June&nbsp;2026 · 4&nbsp;slots open</span>
+      <span class="tag amber">DROP&nbsp;04 / NEW REEL</span>
+    </div>
+
+    <div class="hero-grid">
+      <div class="left">
+        <h1 class="reveal">
+          <span class="l">AI ad videos.</span>
+          <span class="l"><span class="strike">not just pretty.</span></span>
+          <span class="l ital">built for <span class="chip">conversions</span></span>
+          <span class="l">in <span class="chip red">48&nbsp;hours.</span></span>
+        </h1>
+
+        <p class="lede reveal">
+          <span class="ital">ViArc</span> builds ad videos with AI — from brief to A/B variants. <b>15× faster</b> than a production crew and 12× cheaper. No flights. No casting calls. No "just one more round of feedback."
+        </p>
+
+        <div class="actions reveal">
+          <a class="btn-primary" href="#pricing">
+            <span>Launch your first video</span>
+            <span class="arrow">→</span>
+          </a>
+          <a class="btn-ghost" href="#wall">
+            <span>▶</span><span>View portfolio</span>
+          </a>
+        </div>
+
+        <div class="quickstats reveal">
+          <div class="qstat"><b>04<span class="ital">:32</span></b><span>First draft</span></div>
+          <div class="qstat"><b>148</b><span>Brands worked with</span></div>
+          <div class="qstat"><b>×3.4</b><span>Avg. CTR lift</span></div>
+          <div class="qstat"><b>−92<span class="ital">%</span></b><span>Cost reduction</span></div>
+        </div>
+      </div>
+
+      <div class="preview reveal">
+        <span class="sticker s1">LIVE PREVIEW</span>
+        <span class="sticker s2">CUT · v.07</span>
+        <span class="sticker s3">DROP · 48h</span>
+        <div class="frame">
+          <div class="ph"></div>
+          <div class="grain"></div>
+          <div class="vignette"></div>
+          <div class="ui-top">
+            <span class="rec">REC · 4K</span>
+            <span>SHOT 03/12</span>
+          </div>
+          <div class="progress"></div>
+          <div class="ui-bot">
+            <div class="title">«On the Go»<br/>Dawn Coffee</div>
+            <div class="play">▶</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- MARQUEE -->
+<div class="marq" aria-hidden="true">
+  <div class="marq-track">
+    <span class="marq-item">Script <span class="ital">in 12 minutes</span> <svg class="star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.4 7.4H22l-6.2 4.5L18.2 22 12 17.4 5.8 22l2.4-8.1L2 9.4h7.6z"/></svg></span>
+    <span class="marq-item">Voiceover <span class="ital">in 32 languages</span> <svg class="star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.4 7.4H22l-6.2 4.5L18.2 22 12 17.4 5.8 22l2.4-8.1L2 9.4h7.6z"/></svg></span>
+    <span class="marq-item">A/B variants <span class="ital">×12 in one batch</span> <svg class="star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.4 7.4H22l-6.2 4.5L18.2 22 12 17.4 5.8 22l2.4-8.1L2 9.4h7.6z"/></svg></span>
+    <span class="marq-item">No production crew needed <svg class="star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.4 7.4H22l-6.2 4.5L18.2 22 12 17.4 5.8 22l2.4-8.1L2 9.4h7.6z"/></svg></span>
+    <span class="marq-item">Script <span class="ital">in 12 minutes</span> <svg class="star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.4 7.4H22l-6.2 4.5L18.2 22 12 17.4 5.8 22l2.4-8.1L2 9.4h7.6z"/></svg></span>
+    <span class="marq-item">Voiceover <span class="ital">in 32 languages</span> <svg class="star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.4 7.4H22l-6.2 4.5L18.2 22 12 17.4 5.8 22l2.4-8.1L2 9.4h7.6z"/></svg></span>
+    <span class="marq-item">A/B variants <span class="ital">×12 in one batch</span> <svg class="star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.4 7.4H22l-6.2 4.5L18.2 22 12 17.4 5.8 22l2.4-8.1L2 9.4h7.6z"/></svg></span>
+    <span class="marq-item">No production crew needed <svg class="star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.4 7.4H22l-6.2 4.5L18.2 22 12 17.4 5.8 22l2.4-8.1L2 9.4h7.6z"/></svg></span>
+  </div>
+</div>
+
+<!-- PAIN: cost compare -->
+<section class="pain" id="pain" data-screen-label="03 Pain">
+  <div class="container">
+    <div class="head reveal">
+      <h2>One video the old way costs <span class="ital">$25,000</span> and 4&nbsp;weeks of your life</h2>
+      <p>Production crew, locations, actors, sound design, editing, brand approvals, re-dubbing for each market — and only then A/B testing. <b>We ran the numbers. There's a better way.</b></p>
+    </div>
+
+    <div class="compare reveal">
+      <div class="col old">
+        <h3>Traditional Production <span class="badge">THE OLD WAY</span></h3>
+        <div class="row"><span class="k">Pre-production · brief, script, shot list</span><span class="v">7 days</span></div>
+        <div class="row"><span class="k">Casting &amp; locations</span><span class="v">5 days · $4,200</span></div>
+        <div class="row"><span class="k">Shoot day · 18-person crew</span><span class="v">2 days · $10,200</span></div>
+        <div class="row"><span class="k">Edit, colour grade, motion graphics</span><span class="v">10 days · $6,000</span></div>
+        <div class="row"><span class="k">Voiceover &amp; localisation · 3 languages</span><span class="v">7 days · $3,100</span></div>
+        <div class="row"><span class="k">A/B adaptations — not realistic</span><span class="v">+$14,800</span></div>
+        <div class="total"><span class="k">Total for one draft</span><span class="v">$25,000</span></div>
+      </div>
+
+      <div class="vs"><div class="ring">vs</div></div>
+
+      <div class="col new">
+        <h3>ViArc · AI Studio <span class="badge">THE RIGHT WAY</span></h3>
+        <div class="row"><span class="k">One-page brief</span><span class="v">2 hours · $0</span></div>
+        <div class="row"><span class="k">Script &amp; AI talent casting</span><span class="v">6 hours · included</span></div>
+        <div class="row"><span class="k">AI assembly · 4K master</span><span class="v">24 hours · included</span></div>
+        <div class="row"><span class="k">Voiceover · 32 languages out of the box</span><span class="v">2 hours · included</span></div>
+        <div class="row"><span class="k">Adaptations — 12 formats</span><span class="v">14 hours · included</span></div>
+        <div class="row"><span class="k">A/B pack — up to 12 variants</span><span class="v">included</span></div>
+        <div class="total"><span class="k">Total one draft <b>+ A/B</b></span><span class="v"><span data-cost-ticker data-target="1900">0</span>&nbsp;<span class="ital">$</span></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MANIFESTO — word-by-word scroll highlight -->
+<section class="manifesto" data-screen-label="04 Manifesto">
+  <div class="container">
+    <p class="body">
+      <span class="word">Ads </span><span class="word">aren't </span><span class="word">shot </span><span class="word">anymore. </span>
+      <span class="word"><em>Ads </em></span><span class="word"><em>are </em></span><span class="word"><em>written </em></span><span class="word"><em>in&nbsp;prompts</em></span><span class="word"> — </span>
+      <span class="word">and&nbsp;tested </span><span class="word">in&nbsp;batches. </span>
+      <span class="word">Winners </span><span class="word">stay. </span>
+      <span class="word">The&nbsp;rest </span><span class="word">get&nbsp;rebuilt </span><span class="word"><em class="lime">overnight</em></span><span class="word">.</span>
+    </p>
+    <div class="meta">
+      <span>MANIFEST · 04</span>
+      <span>ViArc · 2026</span>
+    </div>
+  </div>
+</section>
+
+<!-- VIDEO WALL -->
+<section class="wall" id="wall" data-screen-label="05 Wall">
+  <div class="container">
+    <div class="head reveal">
+      <h2>Studio wall.<br/>Fresh reels · <span class="ital">click <span class="ital red">any</span></span></h2>
+      <div class="right">
+        <span class="tag">42 reels · April 2026</span>
+        <span class="tag amber">NOW SHOWING ↻</span>
+      </div>
+    </div>
+
+    <div class="wall-layout reveal">
+      <!-- NOW SHOWING -->
+      <aside class="now" aria-live="polite">
+        <div class="stage">
+          <div class="layer on">
+            <div class="canvas canvas-1"></div>
+            <div class="scan"></div>
+            <div class="grain"></div>
+            <div class="vignette"></div>
+          </div>
+          <span class="badge live">NOW SHOWING</span>
+          <span class="rec">4K · 9:16</span>
+          <div class="caption">«On the Go»</div>
+          <div class="play">▶</div>
+          <div class="timeline"></div>
+          <div class="timecodes"><span>00:00</span><span>00:30</span></div>
+        </div>
+        <div class="info">
+          <div>
+            <div class="name">On the Go</div>
+            <div class="brand">DAWN COFFEE</div>
+          </div>
+          <div class="ctr">
+            <b>+312%</b>
+            <span>CTR vs&nbsp;baseline</span>
+          </div>
+        </div>
+        <div class="meta-row">
+          <span class="chip">FMCG</span>
+          <span class="chip">Reels</span>
+          <span class="chip">00:30</span>
+          <span class="chip">US·UK·AU</span>
+        </div>
+        <p class="desc">Series of 8 coffee spots for quick-service. Localised for US/UK/AU. Launched across Reels and TikTok.</p>
+      </aside>
+
+      <!-- WALL — 3 scrolling columns -->
+      <div class="wall-grid">
+        <div class="wall-col col-1"><div class="wall-track"></div></div>
+        <div class="wall-col col-2 down"><div class="wall-track"></div></div>
+        <div class="wall-col col-3 fast"><div class="wall-track"></div></div>
+      </div>
+    </div>
+
+    <div class="ledger reveal">
+      <div class="cell"><div class="k">/01 · WORK</div><div class="v">148 <span class="ital">projects</span></div></div>
+      <div class="cell"><div class="k">/02 · LANG</div><div class="v">32 <span class="ital">languages</span></div></div>
+      <div class="cell"><div class="k">/03 · CTR</div><div class="v">×3.4 <span class="ital">avg lift</span></div></div>
+      <div class="cell"><div class="k">/04 · TIME</div><div class="v">48 <span class="ital">hours</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="process" id="process" data-screen-label="06 Process">
+  <div class="container">
+    <div class="head reveal">
+      <h2>One video in <span class="ital red">48&nbsp;hours</span> —<br/>here's <span class="ital">how we build it</span></h2>
+      <span class="tag">PROCESS · 04 STEPS</span>
+    </div>
+
+    <div class="timeline reveal">
+      <div class="bar"></div>
+      <div class="steps">
+        <div class="step s1">
+          <span class="dot"></span>
+          <span class="time">+00:00 → +02:00</span>
+          <span class="num">/01</span>
+          <h3>One-page brief</h3>
+          <p>Product, goal, audience, tone. Within two hours you get three creative directions and a reference board.</p>
+          <div class="vis"><div class="v-inner"></div></div>
+        </div>
+        <div class="step s2">
+          <span class="dot"></span>
+          <span class="time">+02:00 → +08:00</span>
+          <span class="num">/02</span>
+          <h3>Script &amp; AI talent casting</h3>
+          <p>We select the "face" of the video, lock the dialogue and rhythm. You approve via shot list — nothing superfluous.</p>
+          <div class="vis"><div class="v-inner"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+        </div>
+        <div class="step s3">
+          <span class="dot"></span>
+          <span class="time">+08:00 → +32:00</span>
+          <span class="num">/03</span>
+          <h3>AI assembly</h3>
+          <p>Video, voice, music, motion graphics and edit run in parallel. Frame-by-frame comments directly in the browser.</p>
+          <div class="vis"><div class="v-inner"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+        </div>
+        <div class="step s4">
+          <span class="dot"></span>
+          <span class="time">+32:00 → +48:00</span>
+          <span class="num">/04</span>
+          <h3>Master &amp; adaptations</h3>
+          <p>4K master, verticals for Reels / Shorts / TikTok, banners, thumbnails. All source files are yours, forever.</p>
+          <div class="vis"><div class="v-inner"><span>16:9</span><span class="a">9:16</span><span>1:1</span><span class="b">4:5</span><span>21:9</span></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CAPABILITIES -->
+<section class="caps" id="caps" data-screen-label="07 Caps">
+  <div class="container">
+    <div class="head reveal">
+      <h2>Under the hood — not one model,<br/>but an <span class="ital">orchestra</span> of tools</h2>
+      <span class="tag">STACK · 07 CAPS</span>
+    </div>
+
+    <div class="bento reveal">
+      <article class="bx b1">
+        <span class="lbl">/01 · LANG</span>
+        <h4>Voiceover &amp; dialogue in <span class="ital">32&nbsp;languages</span></h4>
+        <div class="lang-orbit">
+          <div class="ring r2"></div>
+          <div class="ring r1"></div>
+          <span class="chip c1">EN</span>
+          <span class="chip c2 hot">ES</span>
+          <span class="chip c3">DE</span>
+          <span class="chip c4">FR</span>
+          <span class="chip c5">JP · 32+</span>
+          <div class="core">aA</div>
+        </div>
+        <p>Natural intonation, emotional nuance, local accents. One script — deployed to any market without re-recording.</p>
+      </article>
+
+      <article class="bx b2">
+        <span class="lbl">/02 · COST</span>
+        <h4>One draft + 12&nbsp;A/B variants</h4>
+        <div class="cost-vis">
+          <span class="from">$25,000</span>
+          <span class="to">from $1,900<span class="ital"> </span></span>
+        </div>
+        <p>A complete video and a full pack of variants — for the price of a single shoot day.</p>
+      </article>
+
+      <article class="bx b3">
+        <span class="lbl">/03 · CAST</span>
+        <h4>AI talent casting</h4>
+        <p>Age, look, emotion. Consistent character identity maintained across an entire series.</p>
+      </article>
+
+      <article class="bx b4">
+        <span class="lbl">/04 · A/B</span>
+        <h4><span class="ital">12 variants</span> in one click</h4>
+        <div class="ar-grid">
+          <div>16:9</div><div class="a">9:16</div><div>1:1</div>
+          <div class="a">4:5</div><div>21:9</div><div class="a">2:3</div>
+        </div>
+        <p>Every placement covered: different offers, durations, formats.</p>
+      </article>
+
+      <article class="bx b5">
+        <span class="lbl">/05 · SAFE</span>
+        <h4>Brand-safe control</h4>
+        <p>Auto-check against brand guidelines, colour tokens, and legal restrictions.</p>
+      </article>
+
+      <article class="bx b6">
+        <span class="lbl">/06 · MUSIC</span>
+        <h4>Rhythm &amp; beat-cut editing</h4>
+        <div class="rhythm-vis" style="color:var(--red)"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      </article>
+
+      <article class="bx b7">
+        <span class="lbl">/07 · OWN</span>
+        <h4>Source files are <span class="ital">yours, forever</span></h4>
+        <p>4K master, premultiplied alphas, DaVinci / Premiere project files. No studio lock-in.</p>
+        <div class="brand-tick"><span>4K</span><span>ProRes</span><span>EXR</span><span>DRP</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- METRICS -->
+<section class="metrics" data-screen-label="08 Metrics">
+  <div class="container">
+    <div class="head reveal">
+      <h2>Numbers we&nbsp;<span class="ital">love to open</span><br/>on the first call</h2>
+      <span class="tag" style="background:transparent;color:var(--bg);border-color:color-mix(in oklab, var(--bg) 30%, transparent)">RESULTS · Q1 2026</span>
+    </div>
+    <div class="grid reveal">
+      <div class="met"><span class="mono">/01 · CTR</span><b>×3.4</b><p>average CTR lift vs. traditional production shoots</p></div>
+      <div class="met"><span class="mono">/02 · TIME</span><b>48<span class="ital">h</span></b><p>from brief to 4K master and all format adaptations</p></div>
+      <div class="met"><span class="mono">/03 · CPM</span><b>−38<span class="ital">%</span></b><p>cost-per-impression on test campaigns vs. baseline</p></div>
+      <div class="met"><span class="mono">/04 · ROAS</span><b>×2.6</b><p>average return on ad spend across client campaigns</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIAL -->
+<section class="test" data-screen-label="09 Test">
+  <div class="bigq" aria-hidden="true">"</div>
+  <div class="container">
+    <p class="body">
+      "For three years we couldn't test fast enough. With ViArc <em>we ship 6 creatives a week</em> and already know which one works."
+    </p>
+    <div class="meta">
+      <div class="who">
+        <div class="av"></div>
+        <div>
+          <b>Sarah Mitchell</b>
+          <span>Head of&nbsp;Brand, Apex Bank</span>
+        </div>
+      </div>
+      <div class="stat">
+        <b>×4.1<span class="ital">↑</span></b>
+        <span>CTR on the 'Deposit-60' campaign</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section class="pricing" id="pricing" data-screen-label="10 Pricing">
+  <div class="container">
+    <div class="head reveal">
+      <span class="tag"><span class="dot"></span>4&nbsp;slots open · June&nbsp;2026</span>
+      <h2>Plans that <span class="ital">pay for themselves</span><br/>on the first test budget</h2>
+      <p>Transparent. No hidden line items. All source files, master files, and rights are yours.</p>
+    </div>
+
+    <div class="plans reveal">
+      <article class="plan">
+        <div class="top">
+          <h3>Solo</h3>
+          <span class="badge">Single video</span>
+        </div>
+        <div class="price">
+          <b>$1,900&nbsp;<span class="ital"> </span></b>
+          <span>/ draft + 3&nbsp;revisions</span>
+        </div>
+        <ul>
+          <li>1&nbsp;video up to 30 sec, 4K</li>
+          <li>Script, casting, edit</li>
+          <li>Adaptations: 16:9, 9:16, 1:1</li>
+          <li>Localisation in 1&nbsp;language</li>
+          <li>Delivered in 48&nbsp;hours</li>
+        </ul>
+        <div class="pcta"><span>Start Solo</span><span class="arr"></span></div>
+      </article>
+
+      <article class="plan feature">
+        <div class="top">
+          <h3>Campaign</h3>
+          <span class="badge">Most popular</span>
+        </div>
+        <div class="price">
+          <b>$5,900&nbsp;<span class="ital"> </span></b>
+          <span>/ campaign</span>
+          <span class="strike">$8,900</span>
+        </div>
+        <ul>
+          <li>4&nbsp;videos along a creative arc</li>
+          <li>Up to 12&nbsp;A/B variants per video</li>
+          <li>3&nbsp;languages included</li>
+          <li>Performance dashboard &amp; CTR analytics</li>
+          <li>Production lead 24/7 on Slack</li>
+          <li>Delivered in 72&nbsp;hours</li>
+        </ul>
+        <div class="pcta"><span>Launch Campaign</span><span class="arr"></span></div>
+      </article>
+
+      <article class="plan">
+        <div class="top">
+          <h3>Studio</h3>
+          <span class="badge">Subscription</span>
+        </div>
+        <div class="price">
+          <b>$13,500&nbsp;<span class="ital"> </span></b>
+          <span>/ month</span>
+        </div>
+        <ul>
+          <li>Up to 12&nbsp;videos per month</li>
+          <li>Unlimited A/B variants &amp; adaptations</li>
+          <li>32&nbsp;languages out of the box</li>
+          <li>Dedicated creative lead</li>
+          <li>SLA: first revision within 4&nbsp;hours</li>
+          <li>NDA&nbsp;+ private Slack workspace</li>
+        </ul>
+        <div class="pcta"><span>Talk Studio</span><span class="arr"></span></div>
+      </article>
+    </div>
+
+    <div class="guarantee reveal">
+      <span>Source files yours, forever</span>
+      <span>NDA on every plan</span>
+      <span>CTR ×2 guarantee or full refund</span>
+      <span>Pay on delivery &amp; approval</span>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq" id="faq" data-screen-label="11 FAQ">
+  <div class="container">
+    <div class="layout reveal">
+      <div class="left">
+        <h2>Common <span class="ital">questions</span>.<br/>Honest answers.</h2>
+        <p>Don't see your question here? Write to <a href="mailto:brief@viarc.ai" style="color:var(--red)">brief@viarc.ai</a>. We reply within an hour during business hours.</p>
+      </div>
+      <div class="list">
+        <details open><summary>Can you tell it's made with AI? <span class="plus">+</span></summary><p>No. We work with the latest generation models and clean up artefacts by hand: skin textures, hair physics, lip-sync dialogue. In blind A/B tests, users can't distinguish our videos from a traditional shoot.</p></details>
+        <details><summary>Who owns the rights and licences? <span class="plus">+</span></summary><p>All rights are yours, irrevocably. Voiceover, music, and talent presets are commercially licensed. We hand over the 4K master, DaVinci / Premiere project files, and all source assets.</p></details>
+        <details><summary>What if our brand has strict guidelines? <span class="plus">+</span></summary><p>Upload your brand guide — we configure a brand-safe layer: colours, typefaces, legal restrictions. Every preview includes an automatic compliance report.</p></details>
+        <details><summary>How many revisions are included? <span class="plus">+</span></summary><p>Solo: 3 rounds. Campaign: unlimited for the first 5 days. Studio: unlimited for the entire subscription term.</p></details>
+        <details><summary>What if the video doesn't hit our metrics? <span class="plus">+</span></summary><p>On Campaign and Studio plans we guarantee CTR ×2 vs. your baseline. If we don't hit it within 14 days — 100% refund, no questions asked.</p></details>
+        <details><summary>Can we use our own branded font and logo? <span class="plus">+</span></summary><p>Yes. Upload your font files and vector logo — the system automatically applies them across all format adaptations.</p></details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final" data-screen-label="12 Final">
+  <div class="container">
+    <h2>
+      <span class="ital">48 hours.</span><br/>
+      <span class="stroke">First video.</span><br/>
+      Zero risk.
+    </h2>
+    <p>Drop a brief — by end of day we'll come back with three creative directions, a timeline, and an exact quote. If it's not a fit, we part ways, no strings attached.</p>
+    <div class="actions">
+      <a class="btn-primary" href="#"><span>Submit your brief</span><span class="arrow">→</span></a>
+      <a class="btn-ghost" href="#wall"><span>▶</span><span>See the work first</span></a>
+    </div>
+    <div class="slots"><span class="dot"></span><span>4&nbsp;slots open in June&nbsp;2026</span></div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer data-screen-label="13 Footer">
+  <div class="container">
+    <div class="grid">
+      <div class="brandcol">
+        <a class="logo" href="#"><span class="gl">V</span> ViArc</a>
+        <p>AI-powered video ad studio that builds creatives at the speed of ideas. New York · Lisbon · Dubai.</p>
+        <span class="mono">© 2026 ViArc Studio</span>
+      </div>
+      <div>
+        <h5>Studio</h5>
+        <ul>
+          <li><a href="#wall">Work</a></li>
+          <li><a href="#process">Process</a></li>
+          <li><a href="#caps">Stack</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Contact</h5>
+        <ul>
+          <li><a href="mailto:brief@viarc.ai">brief@viarc.ai</a></li>
+          <li><a href="#">Twitter / X · @viarc</a></li>
+          <li><a href="#">LinkedIn</a></li>
+          <li><a href="#">Marketer's guide</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Legal</h5>
+        <ul>
+          <li><a href="#">Terms &amp; NDA</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Model Licences</a></li>
+          <li><a href="#">Open Roles</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="baseline"><span class="ital">Ads</span>, <span class="lime">assembled</span> by AI.</div>
+
+    <div class="legal">
+      <span>VIARC STUDIO · 2026</span>
+      <span>NYC · LISBON · DUBAI</span>
+      <span>v.3 · DROP 04</span>
+    </div>
+  </div>
+</footer>
+
+<script src="v3.js"></script>
+</body>
+</html>
