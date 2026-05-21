@@ -83,7 +83,7 @@ img,svg{display:block;max-width:100%}
 
 /* Hero preview frame */
 .hero .preview{position:relative}
-.hero .frame{aspect-ratio:4/5;border-radius:22px;background:#000;position:relative;overflow:hidden;box-shadow:0 30px 80px -20px rgba(0,0,0,.6), 0 0 0 1px var(--line-2);transform:rotate(-3deg);transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.hero .frame{aspect-ratio:16/9;border-radius:22px;background:#000;position:relative;overflow:hidden;box-shadow:0 30px 80px -20px rgba(0,0,0,.6), 0 0 0 1px var(--line-2);transform:rotate(-3deg);transition:transform .8s cubic-bezier(.2,.7,.2,1)}
 .hero .frame:hover{transform:rotate(0deg) scale(1.02)}
 .hero .frame .ph{position:absolute;inset:0;background:
   conic-gradient(from 120deg at 50% 50%, var(--red), var(--plum), var(--amber), var(--red));
